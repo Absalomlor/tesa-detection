@@ -1,0 +1,10 @@
+# สำหรับ ByteTrack (built-in YOLO)
+ultralytics
+opencv-python
+scikit-learn
+joblib
+pandas
+numpy
+
+# สำหรับ DeepSORT
+deep-sort-realtime
